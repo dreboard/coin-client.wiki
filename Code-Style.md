@@ -16,7 +16,7 @@ All code conforms to [PSR-12](https://www.php-fig.org/psr/psr-12/) standards.  A
         }
         try {
             return DB::select('CALL CategoryGetAllInfoByUser(?,?)', [$id, Auth::id()]);
-        } catch (QueryException $e) {
+        } catch (QueryException | Throwable $e) {
             Log::error('DB Error -- '. __CLASS__.'/'.__METHOD__. '/'.$e->getMessage());
             return redirect('home')->with('status', 'Category types do not exist');
         }
