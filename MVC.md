@@ -2,7 +2,7 @@
 
 Currently all coin models, category, type and coin, are only used as shells for each table.
 
-- Currently, Repositories are where the stored procedures are called, helpers and traits help filter/merge data
+- Repositories are where the stored procedures are called, helpers and traits help filter/merge data
 - Models will be used for making complex queries from stored MySQL views and return arrays from stored procedures/functions.
 
 ## Views
